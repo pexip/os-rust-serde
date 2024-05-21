@@ -1,3 +1,9 @@
+rust-serde (1.0.200-1+pexip24u1) pexip; urgency=medium
+
+  * New upstream release
+
+ -- Huw Jones <huw@pexip.com>  Tue, 21 May 2024 16:09:29 +0100
+
 rust-serde (1.0.200-1) unstable; urgency=medium
 
   * Team upload.
