@@ -1,3 +1,84 @@
+rust-serde (1.0.229-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.229 from crates.io using debcargo 2.8.4
+
+ -- Simon Quigley <tsimonq2@debian.org>  Wed, 05 Aug 2026 12:46:09 -0500
+
+rust-serde (1.0.228-3) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.228 from crates.io using debcargo 2.7.11
+  * Remove old breaks.
+  * Add breaks on "librust-swc-common-dev (<< 14.0.2+35.0.0~ds-6~)" due to
+    bug #1120671.
+
+ -- Peter Michael Green <plugwash@debian.org>  Mon, 01 Dec 2025 00:09:32 +0000
+
+rust-serde (1.0.228-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.228 from crates.io using debcargo 2.7.11
+  * Upload to unstable.
+
+ -- Peter Michael Green <plugwash@debian.org>  Thu, 27 Nov 2025 13:04:49 +0000
+
+rust-serde (1.0.228-1) experimental; urgency=medium
+
+  * Package serde 1.0.228 from crates.io using debcargo 2.7.11
+
+  [ Peter Michael Green ]
+  * Team upload.
+  * Package serde 1.0.226 from crates.io using debcargo 2.7.8 (Closes:
+    #1117622)
+  * Drop patch fix-tests-no-default-features.patch, the code it patched
+    no longer exists.
+
+ -- James McCoy <jamessan@debian.org>  Fri, 14 Nov 2025 06:56:11 -0500
+
+rust-serde (1.0.219-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.219 from crates.io using debcargo 2.7.8
+
+ -- Colin Watson <cjwatson@debian.org>  Wed, 20 Aug 2025 11:39:54 +0100
+
+rust-serde (1.0.217-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.217 from crates.io using debcargo 2.7.6
+
+ -- Daniel Kahn Gillmor <dkg@fifthhorseman.net>  Thu, 09 Jan 2025 16:35:15 -0500
+
+rust-serde (1.0.215-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.215 from crates.io using debcargo 2.7.4
+
+ -- Colin Watson <cjwatson@debian.org>  Sun, 24 Nov 2024 15:33:36 +0000
+
+rust-serde (1.0.210-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.210 from crates.io using debcargo 2.6.1
+  * Fix tests with --no-default-features.
+
+ -- Peter Michael Green <plugwash@debian.org>  Thu, 12 Sep 2024 01:59:42 +0000
+
+rust-serde (1.0.210-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.210 from crates.io using debcargo 2.6.1
+
+ -- Daniel Kahn Gillmor <dkg@fifthhorseman.net>  Mon, 09 Sep 2024 15:59:51 -0400
+
+rust-serde (1.0.203-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde 1.0.203 from crates.io using debcargo 2.6.1
+
+ -- Blair Noctis <n@sail.ng>  Tue, 04 Jun 2024 13:57:42 +0000
+
 rust-serde (1.0.200-1) unstable; urgency=medium
 
   * Team upload.
