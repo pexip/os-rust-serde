@@ -1,23 +1,25 @@
 Source: rust-serde
 Section: rust
-Priority: optional
-Build-Depends: debhelper (>= 12),
- dh-cargo (>= 25),
- cargo:native <!nocheck>,
- rustc:native (>= 1.31) <!nocheck>,
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.56) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-serde-derive-1.0.200+default-dev <!nocheck>
+ librust-serde-core-1.0+result-dev (<< 1.0.230) <!nocheck>,
+ librust-serde-core-1.0+result-dev (>= 1.0.229) <!nocheck>,
+ librust-serde-core-1.0+std-dev (<< 1.0.230) <!nocheck>,
+ librust-serde-core-1.0+std-dev (>= 1.0.229) <!nocheck>
 Maintainer: Pexip AS <packaging@pexip.com>
 XSBC-Pexip-Original-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 XSBC-Pexip-Original-Uploaders:
  Ximin Luo <infinity0@debian.org>,
  Wolfgang Silbermayr <wolfgang@silbermayr.at>
-Standards-Version: 4.6.2
+Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/serde]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/serde
 Homepage: https://serde.rs
 X-Cargo-Crate: serde
-Rules-Requires-Root: no
+X-Cargo-Crate-Version: 1.0.229
 XS-Pexip-Upstream: http://ftp.debian.org/debian/ forky
 
 Package: librust-serde-dev
@@ -25,8 +27,17 @@ Architecture: any
 Multi-Arch: same
 Depends:
  ${misc:Depends},
- librust-serde-derive-1+default-dev,
- librust-serde-derive-1.0.200+default-dev
+ librust-serde-core-1.0+alloc-dev (<< 1.0.230),
+ librust-serde-core-1.0+alloc-dev (>= 1.0.229),
+ librust-serde-core-1.0+rc-dev (<< 1.0.230),
+ librust-serde-core-1.0+rc-dev (>= 1.0.229),
+ librust-serde-core-1.0+result-dev (<< 1.0.230),
+ librust-serde-core-1.0+result-dev (>= 1.0.229),
+ librust-serde-core-1.0+std-dev (<< 1.0.230),
+ librust-serde-core-1.0+std-dev (>= 1.0.229),
+ librust-serde-core-1.0+unstable-dev (<< 1.0.230),
+ librust-serde-core-1.0+unstable-dev (>= 1.0.229),
+ librust-serde-derive-1+default-dev
 Provides:
  librust-serde+alloc-dev (= ${binary:Version}),
  librust-serde+default-dev (= ${binary:Version}),
@@ -51,14 +62,16 @@ Provides:
  librust-serde-1.0+serde-derive-dev (= ${binary:Version}),
  librust-serde-1.0+std-dev (= ${binary:Version}),
  librust-serde-1.0+unstable-dev (= ${binary:Version}),
- librust-serde-1.0.200-dev (= ${binary:Version}),
- librust-serde-1.0.200+alloc-dev (= ${binary:Version}),
- librust-serde-1.0.200+default-dev (= ${binary:Version}),
- librust-serde-1.0.200+derive-dev (= ${binary:Version}),
- librust-serde-1.0.200+rc-dev (= ${binary:Version}),
- librust-serde-1.0.200+serde-derive-dev (= ${binary:Version}),
- librust-serde-1.0.200+std-dev (= ${binary:Version}),
- librust-serde-1.0.200+unstable-dev (= ${binary:Version})
-Breaks: librust-cargo-dev (<= 0.43.1-4), librust-debcargo-dev (<= 2.4.4-1)
+ librust-serde-1.0.229-dev (= ${binary:Version}),
+ librust-serde-1.0.229+alloc-dev (= ${binary:Version}),
+ librust-serde-1.0.229+default-dev (= ${binary:Version}),
+ librust-serde-1.0.229+derive-dev (= ${binary:Version}),
+ librust-serde-1.0.229+rc-dev (= ${binary:Version}),
+ librust-serde-1.0.229+serde-derive-dev (= ${binary:Version}),
+ librust-serde-1.0.229+std-dev (= ${binary:Version}),
+ librust-serde-1.0.229+unstable-dev (= ${binary:Version})
+Breaks:
+ rustc (<< 1.56~),
+ librust-swc-common-dev (<< 14.0.2+35.0.0~ds-6~)
 Description: Generic serialization/deserialization framework - Rust source code
  Source code for Debianized Rust crate "serde"
