@@ -18,7 +18,7 @@ Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/se
 Homepage: https://serde.rs
 X-Cargo-Crate: serde
 Rules-Requires-Root: no
-XS-Pexip-Upstream: http://ftp.debian.org/debian/ trixie
+XS-Pexip-Upstream: http://ftp.debian.org/debian/ forky
 
 Package: librust-serde-dev
 Architecture: any
